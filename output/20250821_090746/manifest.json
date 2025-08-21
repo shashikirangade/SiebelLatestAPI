@@ -1,0 +1,27 @@
+[
+  {
+    "name": "companyInfo",
+    "role": "section",
+    "selector": ".company-info"
+  },
+  {
+    "name": "contactList",
+    "role": "section",
+    "selector": ".contacts"
+  },
+  {
+    "name": "serviceRequests",
+    "role": "section",
+    "selector": ".service-requests"
+  },
+  {
+    "name": "opportunities",
+    "role": "section",
+    "selector": ".opportunities"
+  },
+  {
+    "name": "timeline",
+    "role": "section",
+    "selector": ".timeline"
+  }
+]

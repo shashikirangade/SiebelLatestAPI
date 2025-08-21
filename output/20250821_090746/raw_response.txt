@@ -1,0 +1,146 @@
+```json
+[
+  {
+    "name": "companyInfo",
+    "role": "section",
+    "selector": ".company-info"
+  },
+  {
+    "name": "contactList",
+    "role": "section",
+    "selector": ".contacts"
+  },
+  {
+    "name": "serviceRequests",
+    "role": "section",
+    "selector": ".service-requests"
+  },
+  {
+    "name": "opportunities",
+    "role": "section",
+    "selector": ".opportunities"
+  },
+  {
+    "name": "timeline",
+    "role": "section",
+    "selector": ".timeline"
+  }
+]
+```
+
+```html
+<div class="dashboard">
+  <section class="company-info">
+    <img src="logo.png" alt="Logo">
+    <h2>ABC Construction</h2>
+    <p>3712233445</p>
+    <a href="http://www.abgsc.com">www.abgsc.com</a>
+    <p>Dzarciena 91</p>
+  </section>
+
+  <section class="contacts">
+    <h3>Contacts</h3>
+    <div class="contact-item">
+      <img src="photo1.jpg" alt="Contact Photo">
+      <div class="contact-details">
+        <h4>Aaron Bell</h4>
+        <p>HR</p>
+        <p>278-5387</p>
+      </div>
+    </div>
+    <!-- More contacts -->
+  </section>
+
+  <section class="service-requests">
+    <h3>Service Request</h3>
+    <div class="service-item">
+      <p>Problems with internet</p>
+      <p>Electrical</p>
+      <p>Dec 14, 2018</p>
+      <p>3-Medium</p>
+    </div>
+    <!-- More service requests -->
+  </section>
+
+  <section class="opportunities">
+    <h3>Opportunities</h3>
+    <div class="opportunity-item">
+      <p>teST</p>
+      <p>Feb 5, 2019</p>
+      <p>$30.00</p>
+    </div>
+    <!-- More opportunities -->
+  </section>
+
+  <section class="timeline">
+    <h3>February 2019</h3>
+    <div class="activity-item">
+      <img src="user.jpg" alt="User Photo">
+      <div class="activity-details">
+        <h4>Brandie Knight</h4>
+        <p>Appointment</p>
+        <p>Created By Brandie Knight at Feb 13, 2019, 8:45 AM</p>
+      </div>
+    </div>
+    <!-- More activities -->
+  </section>
+</div>
+```
+
+```css
+body {
+  background-color: #424242;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+section {
+  background-color: #333333;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.company-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.contacts, .service-requests, .opportunities {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-item, .service-item, .opportunity-item {
+  background-color: #555555;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.timeline {
+  grid-column: span 2;
+}
+
+.timeline .activity-item {
+  display: flex;
+  align-items: center;
+  background-color: #555555;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+img {
+  border-radius: 50%;
+  margin-right: 10px;
+}
+```

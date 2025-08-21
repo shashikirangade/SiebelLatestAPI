@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel">
+  <div class="panel-head">
+    <h2>Siebel WebTemplate</h2>
+    <div class="panel-actions">
+      <select id="modelSelect" class="select">
+        <option value="gpt-4o" selected>gpt-4o</option>
+        <option value="gpt-4o-mini">gpt-4o-mini</option>
+      </select>
+    </div>
+  </div>
+
+  <div id="errorBanner" class="error-banner" style="display:none;"></div>
+
+  <div class="uploader">
+    <form id="uploadForm" enctype="multipart/form-data">
+      <input id="imageInput" type="file" name="image" accept="image/*" required />
+      <button class="btn" type="submit">Preview Siebel WebTemplate</button>
+    </form>
+    <div class="hint">Upload a screen and we’ll generate semantic HTML, CSS, and a manifest. We won’t overwrite your logic.</div>
+  </div>
+
+  <div id="previewBlock" class="preview-block" style="display:none;">
+    <iframe id="previewFrame"></iframe>
+    <div class="preview-actions">
+      <button id="btnGenerate" class="btn primary">Generate Siebel WebTemplate</button>
+      <button id="btnRetry" class="btn ghost">Didn’t like response? Generate again</button>
+      <a id="btnRaw" class="btn link" href="#" download>Download Raw Response</a>
+      <a id="btnHtml" class="btn link" href="#" download>Download HTML</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
